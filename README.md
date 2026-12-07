@@ -2,7 +2,57 @@
 
 A command line tool that ranks antibody candidates by developability, from sequence only. It answers one question: which designs are worth making first?
 
-Version: triage 3.1.0 (ranker 2.0.0). Tests: 65 pass. Date of this README: 7 December 2026.
+Version: triage 3.1.0 (ranker 2.0.0). Tests: 65 pass. Date of this README: 7 December 2026. Author: Meda Anil Kumar, Computer Science Engineering. GitHub: anilkumara9.
+
+## System design
+
+![System design diagram](docs/diagram/system-design.png)
+
+Full explanation, rebuild commands, light and dark versions: [docs/SYSTEM_DESIGN.md](docs/SYSTEM_DESIGN.md). Dark image: [docs/diagram/system-design-dark.png](docs/diagram/system-design-dark.png). Interactive HTML: [docs/diagram/system-design.html](docs/diagram/system-design.html).
+
+## Tech stack
+
+| Layer | Technology | Used for | Version / note |
+| --- | --- | --- | --- |
+| Language | Python | All ranker, benchmark, and experiment code | 3.10 or newer, CPU only, no GPU |
+| Ranker core | Python standard library only | FASTA parsing, variable domain cut, CDR-H3 finder, 8 axes, Pareto ranking, hard flags, CLI | No new dependency for the shipped ranker |
+| Benchmark | scipy | Spearman correlation, AUC, bootstrap | scipy >= 1.11, from requirements.txt |
+| Numbering validation | ANARCII | Validated the CDR-H3 finder against 137 Jain and 10 KEGG antibodies | 2.0.8, pip, no HMMER |
+| DeepSP, experiment only | TensorFlow, tf-keras | Generated SAP_pos_CDR descriptors from sequences | TensorFlow 2.22.0 CPU, tf-keras 2.22.0, separate venv, repo commit 86cd81dc, MIT licence. The ranker does not run TensorFlow, it reads a supplied descriptor CSV |
+| ESM-2, experiment only | PyTorch, ESM-2 | Mean per-residue pseudo-log-likelihood of VH, t6 8M and t12 35M | CPU only, about 44 seconds per sequence for t12. Both models do not ship |
+| IgFold | IgFold 1.0.1, PyTorch | Not run, blocked twice, gated | Licence non-commercial only, needs a go-ahead naming IgFold specifically |
+| Excel report | openpyxl | ImmunitoAI_Triage_Ranker_Report.xlsx, 8 sheets | Built from the real result CSVs, numbers stored as numbers |
+| Screenshot | Pillow | results/FINAL_SCREENSHOT.png, from verified numbers, not a mockup | Dark navy, white text |
+| System design diagram | stack-diagram skill, caru-ini/stack-diagram | docs/diagram/system-design.html, PNG light and dark | Installed with npx skills add, commit 1b3759, nothing posted to its public gallery |
+| Version control | Git, GitHub | Repo anilkumara9/immunitoai-triage-ranker, main branch | Public, 1 commit at push, 169 files |
+| Data | Public data only | Jain 2017 (137 antibodies), Jain 2024 (43 antibodies), Thera-SAbDab, IMGT 129 human germline V genes, KEGG 10 examples | No private ImmunitoAI data used, sources in data/SOURCES.md |
+
+What is not in the stack: no web UI, no database, no web server, no paid API, no GPU, no binding prediction model.
+
+## Files in this repo
+
+| File | What it is |
+| --- | --- |
+| README.md | This file |
+| REPORT.md | Full project report, 11 tables, every number cites its source file |
+| ImmunitoAI_Triage_Ranker_Report.xlsx | Excel report, 8 sheets: Cover, Benchmark_Summary, Ranked_Examples, Ranked_DeepSP, Jain137_ESM2_t12, Jain2024_ESM2_t12, DeepSP_Jain, Targets |
+| docs/SYSTEM_DESIGN.md | System design explanation, with diagram links and rebuild commands |
+| docs/diagram/system-design.png | System design diagram, light |
+| docs/diagram/system-design-dark.png | System design diagram, dark |
+| docs/diagram/system-design.html | System design diagram, interactive HTML, source of truth |
+| results/FINAL_SCREENSHOT.png | Latest verified results screenshot, triage 3.1.0, 65 tests pass |
+| results/FINAL_SCREENSHOT_v4.png | Same screenshot, versioned file name |
+| LEARN_PACK.md | Learn pack, 2,530 words, 10 question quiz, pass mark 8 of 10 |
+| OUTREACH_DRAFT.md | Outreach draft to Aridni Shah and Trisha Chatterjee, 194 words, not sent |
+| CEO_BRIEF_v3.md | CEO brief, the blind test ask: 100 past designs |
+| BOSS_LEARN_v3.md | Plain words guide so Meda Anil Kumar can explain every part |
+| config.json | One config file: weights, flag cuts, percentiles, 50 MB cap, file paths |
+| src/cli.py | One entry point, triage 3.1.0, subcommands rank, benchmark, feedback, cards, targets |
+| results/benchmark_v3.md | v3 benchmark, DeepSP and ESM-2 t6 and t12 results |
+| results/benchmark_v2.md | v2 benchmark, with DeepSP section appended |
+| results/deepsp_v3.md | DeepSP setup, licence, and results |
+| results/esm2_t12_analysis.json | ESM-2 t12 numbers, AUC 0.580 / 0.439 |
+| data/targets.csv | 15 competitors, CD40, GITR, CXCR4 |
 
 ## What it does and does not do
 
@@ -48,8 +98,6 @@ python3 -m src.cli rank examples/therapeutics.fasta -o results/ranked_deepsp.csv
 ```
 
 Result: 1 make first (durvalumab), 1 review flags first (atezolizumab, SAP_pos_CDR 38.1), 6 later, 2 deprioritise. The DeepSP flag changes atezolizumab from make first to review flags first. It does not change its total score.
-
-System design diagram: [docs/SYSTEM_DESIGN.md](docs/SYSTEM_DESIGN.md)
 
 ## Install
 
