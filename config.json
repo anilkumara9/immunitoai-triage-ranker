@@ -1,0 +1,85 @@
+{
+  "deepsp": {
+    "auc_jain137": 0.706,
+    "auc_jain2024": 0.745,
+    "column": "SAP_pos_CDR",
+    "flag_cut": 34.42,
+    "hic_only": true,
+    "hic_rho_jain137": 0.56,
+    "hic_rho_jain2024": 0.649,
+    "median_good": 28.88,
+    "median_not_good": 34.42
+  },
+  "flag_cuts": {
+    "cdr_len_high": 18,
+    "cdr_len_low": 8,
+    "charge_high": 5.65,
+    "charge_low": -3.29,
+    "deepsp_sap_pos_cdr": 34.42,
+    "hot_windows": 8,
+    "mean_kd": -0.198,
+    "motif_liabilities": 6,
+    "pi_high": 9.56,
+    "pi_low": 5.25
+  },
+  "max_mb": 50,
+  "pareto_axes": [
+    "agg_hot_windows",
+    "liabilities_total",
+    "acsins_charge_risk"
+  ],
+  "paths": {
+    "benchmark_output": "results/benchmark_v2.md",
+    "deepsp_jain137": "results/deepsp_jain137.csv",
+    "deepsp_jain2024": "results/deepsp_jain2024.csv",
+    "deepsp_therapeutics": "results/deepsp_therapeutics.csv",
+    "examples": "examples/therapeutics.fasta",
+    "germline": "data/reference/human_germline_v.fasta",
+    "targets": "data/targets.csv"
+  },
+  "reference_percentiles": {
+    "cdr_h3_length": [
+      8.0,
+      12.0,
+      18.2
+    ],
+    "fv_charge": [
+      -3.29,
+      1.61,
+      5.65
+    ],
+    "fv_pi": [
+      5.25,
+      8.51,
+      9.56
+    ],
+    "hot_windows": [
+      0.0,
+      3.0,
+      8.0
+    ],
+    "mean_kd": [
+      -0.457,
+      -0.327,
+      -0.198
+    ],
+    "met_count": [
+      1.0,
+      3.0,
+      6.0
+    ],
+    "motif_liabilities": [
+      0.0,
+      2.0,
+      6.0
+    ]
+  },
+  "version": "3.1.0",
+  "weights": {
+    "aggregation": 30,
+    "cdr": 10,
+    "charge": 15,
+    "liabilities": 20,
+    "solubility": 25
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "model": "esm2_t12_35M_UR50D",
+  "sets": {
+    "137": {
+      "n": 137,
+      "file": "esm2_t12_jain137.csv"
+    },
+    "2024": {
+      "n": 43,
+      "file": "esm2_t12_jain2024.csv"
+    }
+  }
+}

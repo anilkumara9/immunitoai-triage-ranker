@@ -1,0 +1,9 @@
+{
+  "model": "esm2_t6_8M_UR50D",
+  "sets": {
+    "2024": {
+      "n": 43,
+      "file": "esm2_jain2024.csv"
+    }
+  }
+}

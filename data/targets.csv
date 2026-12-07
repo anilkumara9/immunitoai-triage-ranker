@@ -1,0 +1,16 @@
+target,competitor,modality,sponsor,mechanism,status,note,source
+CD40,selicrelumab,antibody,Roche,agonist mAb,Phase I,"MTD 0.2 mg/kg, dose limiting cytokine release and urticaria",PMC11749819
+CD40,mitazalimab,antibody,Alligator Bioscience,agonist mAb,Phase Ib/II,"Dose limiting transaminase elevations, not escalated beyond 2 mg/kg",PMC11749819
+CD40,sotigalimab,antibody,Apexigen,agonist mAb,Phase I/II,"High rate of grade 3-4 infusion reactions at 0.6-1.0 mg/kg",PMC11749819
+CD40,iscalimab (CFZ533),antibody,Novartis,antagonist mAb,Phase II,"Transplant and autoimmune use, not an agonist",PMC9031401
+CD40,CDX-1140,antibody,Celldex,agonist mAb,Phase I,"Solid and blood cancers",PMC9031401
+GITR,TRX518,antibody,Leap Therapeutics,agonist mAb,Phase I,"Acceptable safety, limited responses as monotherapy",PMC9475244
+GITR,BMS-986156,antibody,Bristol Myers Squibb,agonist mAb,Phase I/II,"No compelling clinical activity with or without nivolumab",ESMO Open 2023
+GITR,MK-4166,antibody,Merck,agonist mAb,Phase I completed,"No single-agent activity reported",PMC9475244
+GITR,AMG 228,antibody,Amgen,agonist mAb,Terminated,"Terminated, business decision",PMC7451269
+GITR,MEDI1873,ligand-Fc,AstraZeneca,hexameric GITRL,Phase I,"Ligand format, distinct from bivalent antibodies",PMC9475244
+CXCR4,plerixafor,small molecule,Sanofi/Genzyme,antagonist,FDA approved 2008,"Stem cell mobilization, first approved CXCR4 drug",PMC9332179
+CXCR4,motixafortide,peptide,BioLineRx,antagonist,FDA approved 2023,"Stem cell mobilization with G-CSF",dimabio.com CXCR4 review
+CXCR4,mavorixafor,small molecule,X4 Pharmaceuticals,antagonist,FDA approved 2024,"WHIM syndrome, oral",dimabio.com CXCR4 review
+CXCR4,ulocuplumab,antibody,Bristol Myers Squibb,antagonist mAb,Phase I/II,"Main antibody competitor, blood cancers",PMC9332179
+CXCR4,balixafortide,peptide,Polyphor,antagonist,Phase I,"Metastatic breast cancer",PMC9332179

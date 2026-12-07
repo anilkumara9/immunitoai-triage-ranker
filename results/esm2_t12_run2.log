@@ -1,0 +1,80 @@
+loading esm2_t12_35M_UR50D ...
+model loaded in 1.6s
+Jain 137: 137 antibodies
+  resuming: 32 of 137 already done
+  Jain 137 VH [1-32 of 105]: pos 1/127, 13s
+  Jain 137 VH [1-32 of 105]: pos 21/127, 228s
+  Jain 137 VH [1-32 of 105]: pos 41/127, 441s
+  Jain 137 VH [1-32 of 105]: pos 61/127, 647s
+  Jain 137 VH [1-32 of 105]: pos 81/127, 857s
+  Jain 137 VH [1-32 of 105]: pos 101/127, 1069s
+  Jain 137 VH [1-32 of 105]: pos 121/127, 1260s
+  Jain 137 VH [1-32 of 105]: pos 127/127, 1271s
+  Jain 137 VH [1-32 of 105]: done 32 seqs in 1270.7s (39.71s per seq)
+  Jain 137: 32/105 saved to esm2_t12_jain137.partial.csv
+  Jain 137 VH [33-64 of 105]: pos 1/127, 11s
+  Jain 137 VH [33-64 of 105]: pos 21/127, 215s
+  Jain 137 VH [33-64 of 105]: pos 41/127, 419s
+  Jain 137 VH [33-64 of 105]: pos 61/127, 628s
+  Jain 137 VH [33-64 of 105]: pos 81/127, 829s
+  Jain 137 VH [33-64 of 105]: pos 101/127, 1041s
+  Jain 137 VH [33-64 of 105]: pos 121/127, 1222s
+  Jain 137 VH [33-64 of 105]: pos 127/127, 1226s
+  Jain 137 VH [33-64 of 105]: done 32 seqs in 1226.4s (38.33s per seq)
+  Jain 137: 64/105 saved to esm2_t12_jain137.partial.csv
+  Jain 137 VH [65-96 of 105]: pos 1/127, 10s
+  Jain 137 VH [65-96 of 105]: pos 21/127, 214s
+  Jain 137 VH [65-96 of 105]: pos 41/127, 413s
+  Jain 137 VH [65-96 of 105]: pos 61/127, 613s
+  Jain 137 VH [65-96 of 105]: pos 81/127, 816s
+  Jain 137 VH [65-96 of 105]: pos 101/127, 1018s
+  Jain 137 VH [65-96 of 105]: pos 121/127, 1203s
+  Jain 137 VH [65-96 of 105]: pos 127/127, 1208s
+  Jain 137 VH [65-96 of 105]: done 32 seqs in 1208.3s (37.76s per seq)
+  Jain 137: 96/105 saved to esm2_t12_jain137.partial.csv
+  Jain 137 VH [97-105 of 105]: pos 1/125, 3s
+  Jain 137 VH [97-105 of 105]: pos 21/125, 52s
+  Jain 137 VH [97-105 of 105]: pos 41/125, 100s
+  Jain 137 VH [97-105 of 105]: pos 61/125, 152s
+  Jain 137 VH [97-105 of 105]: pos 81/125, 201s
+  Jain 137 VH [97-105 of 105]: pos 101/125, 250s
+  Jain 137 VH [97-105 of 105]: pos 121/125, 296s
+  Jain 137 VH [97-105 of 105]: pos 125/125, 299s
+  Jain 137 VH [97-105 of 105]: done 9 seqs in 298.5s (33.17s per seq)
+  Jain 137: 105/105 saved to esm2_t12_jain137.partial.csv
+wrote /home/hatch/workspace/immunitoai-triage-ranker/results/esm2_t12_jain137.csv
+Jain 2024: 43 antibodies
+  Jain 2024 VH [1-32 of 43]: pos 1/126, 10s
+  Jain 2024 VH [1-32 of 43]: pos 21/126, 205s
+  Jain 2024 VH [1-32 of 43]: pos 41/126, 401s
+  Jain 2024 VH [1-32 of 43]: pos 61/126, 595s
+  Jain 2024 VH [1-32 of 43]: pos 81/126, 792s
+  Jain 2024 VH [1-32 of 43]: pos 101/126, 992s
+  Jain 2024 VH [1-32 of 43]: pos 121/126, 1195s
+  Jain 2024 VH [1-32 of 43]: pos 126/126, 1210s
+  Jain 2024 VH [1-32 of 43]: done 32 seqs in 1209.6s (37.80s per seq)
+  Jain 2024: 32/43 saved to esm2_t12_jain2024.partial.csv
+  Jain 2024 VH [33-43 of 43]: pos 1/129, 3s
+  Jain 2024 VH [33-43 of 43]: pos 21/129, 67s
+  Jain 2024 VH [33-43 of 43]: pos 41/129, 129s
+  Jain 2024 VH [33-43 of 43]: pos 61/129, 199s
+  Jain 2024 VH [33-43 of 43]: pos 81/129, 264s
+  Jain 2024 VH [33-43 of 43]: pos 101/129, 326s
+  Jain 2024 VH [33-43 of 43]: pos 121/129, 385s
+  Jain 2024 VH [33-43 of 43]: pos 129/129, 396s
+  Jain 2024 VH [33-43 of 43]: done 11 seqs in 395.6s (35.97s per seq)
+  Jain 2024: 43/43 saved to esm2_t12_jain2024.partial.csv
+wrote /home/hatch/workspace/immunitoai-triage-ranker/results/esm2_t12_jain2024.csv
+{
+  "model": "esm2_t12_35M_UR50D",
+  "sets": {
+    "137": {
+      "n": 137,
+      "file": "esm2_t12_jain137.csv"
+    },
+    "2024": {
+      "n": 43,
+      "file": "esm2_t12_jain2024.csv"
+    }
+  }
+}

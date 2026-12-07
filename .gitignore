@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+experiments/deepsp/repo/
+results/experiments/igfold/
+**/*.safetensors
+**/*.h5
+__pycache__/
+*.pyc

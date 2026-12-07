@@ -1,0 +1,106 @@
+{
+  "python": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/python.svg",
+    "file": "python.svg",
+    "bytes": 1126
+  },
+  "tensorflow": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/tensorflow-icon-light.svg",
+    "file": "tensorflow.svg",
+    "bytes": 1235,
+    "dark_file": "tensorflow_dark.svg",
+    "dark_url": "https://svgl.app/library/tensorflow-icon-dark.svg"
+  },
+  "pytorch": {
+    "source": "devicon",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+    "file": "pytorch.svg",
+    "bytes": 404
+  },
+  "fasta": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/file-text.svg",
+    "file": "fasta.svg",
+    "bytes": 521
+  },
+  "config": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/settings.svg",
+    "file": "config.svg",
+    "bytes": 662
+  },
+  "csv": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/table.svg",
+    "file": "csv.svg",
+    "bytes": 405
+  },
+  "md": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/file-text.svg",
+    "file": "md.svg",
+    "bytes": 521
+  },
+  "cli": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/terminal.svg",
+    "file": "cli.svg",
+    "bytes": 337
+  },
+  "data": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/database.svg",
+    "file": "data.svg",
+    "bytes": 403
+  },
+  "lab": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/flask-conical.svg",
+    "file": "lab.svg",
+    "bytes": 464
+  },
+  "target": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/crosshair.svg",
+    "file": "target.svg",
+    "bytes": 489
+  },
+  "gated": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/lock.svg",
+    "file": "gated.svg",
+    "bytes": 381
+  },
+  "brain": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/brain.svg",
+    "file": "brain.svg",
+    "bytes": 682
+  },
+  "chart": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/chart-bar.svg",
+    "file": "chart.svg",
+    "bytes": 394
+  },
+  "card": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/id-card.svg",
+    "file": "card.svg",
+    "bytes": 454
+  },
+  "shield": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/shield.svg",
+    "file": "shield.svg",
+    "bytes": 460
+  },
+  "scipy": {
+    "source": "explicit",
+    "url": "https://scipy.org/images/logo.svg",
+    "file": "scipy.svg",
+    "bytes": 7318
+  }
+}

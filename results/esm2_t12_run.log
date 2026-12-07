@@ -1,0 +1,20 @@
+loading esm2_t12_35M_UR50D ...
+Downloading: "https://dl.fbaipublicfiles.com/fair-esm/models/esm2_t12_35M_UR50D.pt" to /home/hatch/.cache/torch/hub/checkpoints/esm2_t12_35M_UR50D.pt
+Downloading: "https://dl.fbaipublicfiles.com/fair-esm/regression/esm2_t12_35M_UR50D-contact-regression.pt" to /home/hatch/.cache/torch/hub/checkpoints/esm2_t12_35M_UR50D-contact-regression.pt
+model loaded in 8.3s
+Jain 137: 137 antibodies
+  Jain 137 VH [1-32 of 137]: pos 1/130, 11s
+  Jain 137 VH [1-32 of 137]: pos 21/130, 218s
+  Jain 137 VH [1-32 of 137]: pos 41/130, 504s
+  Jain 137 VH [1-32 of 137]: pos 61/130, 856s
+  Jain 137 VH [1-32 of 137]: pos 81/130, 1066s
+  Jain 137 VH [1-32 of 137]: pos 101/130, 1277s
+  Jain 137 VH [1-32 of 137]: pos 121/130, 1461s
+  Jain 137 VH [1-32 of 137]: pos 130/130, 1466s
+  Jain 137 VH [1-32 of 137]: done 32 seqs in 1465.9s (45.81s per seq)
+  Jain 137: 32/137 saved to esm2_t12_jain137.partial.csv
+  Jain 137 VH [33-64 of 137]: pos 1/127, 11s
+  Jain 137 VH [33-64 of 137]: pos 21/127, 211s
+  Jain 137 VH [33-64 of 137]: pos 41/127, 411s
+  Jain 137 VH [33-64 of 137]: pos 61/127, 613s
+  Jain 137 VH [33-64 of 137]: pos 81/127, 815s
